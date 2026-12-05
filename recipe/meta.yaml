@@ -1,5 +1,5 @@
 {% set name = "CImg" %}
-{% set version = "4.0.8" %}
+{% set version = "4.1.1" %}
 
 package:
   name: {{ name|lower }}
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://github.com/dtschump/CImg/archive/v.{{ version }}.tar.gz
-  sha256: cef5275ca7a96483090ee225f7009e6f87de3cae952ae7c2d4971c0e767d86da
+  sha256: b0d9cd9a422aede91f14707b2dd9d6c662045436e88f5c3dcad58536cc8c40e2
 
 build:
   number: 0
